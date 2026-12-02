@@ -143,7 +143,7 @@ export const contact = {
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/pradyumna-web-developer/' },
     { label: 'GitHub', href: 'https://github.com/pradyumn8' },
     { label: 'HackerRank', href: 'https://www.hackerrank.com/profile/pradyumnv8' },
-    { label: '3D portfolio', href: 'https://pradyumna-portfollio.netlify.app/' },
+    { label: '3D portfolio', href: 'https://pradyumna-portfollio-3js.netlify.app/' },
   ],
   resume: '/resume.pdf',
 };
